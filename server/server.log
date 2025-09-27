@@ -1,0 +1,14 @@
+{"time":"2025-09-27T01:31:12.213556806+01:00","level":"ERROR","msg":"validation error","event":"validating_user_request","user":""}
+{"time":"2025-09-27T01:33:02.627564032+01:00","level":"ERROR","msg":"validation error","event":"validating_user_request","user":""}
+{"time":"2025-09-27T01:34:10.071205313+01:00","level":"ERROR","msg":"validation error","event":"validating_user_request","user":"adeadura"}
+{"time":"2025-09-27T01:35:15.869418274+01:00","level":"ERROR","msg":"validation error","event":"validating_user_request","user":"adeadura"}
+{"time":"2025-09-27T01:40:02.901167539+01:00","level":"ERROR","msg":"validation error","event":"validating_user_request","user":"adeadura"}
+{"time":"2025-09-27T01:47:34.244492496+01:00","level":"ERROR","msg":"validation error","event":"validating_user_request","user":"adeadura"}
+{"time":"2025-09-27T02:00:25.4157977+01:00","level":"ERROR","msg":"Db error","event":"user creation","user_id":0}
+{"time":"2025-09-27T02:03:35.705697102+01:00","level":"ERROR","msg":"ERROR: relation \"user\" does not exist (SQLSTATE 42P01)","event":"user creation","user_id":0}
+{"time":"2025-09-27T02:04:24.92508485+01:00","level":"ERROR","msg":"ERROR: column \"firsname\" of relation \"users\" does not exist (SQLSTATE 42703)","event":"user creation","user_id":0}
+{"time":"2025-09-27T02:06:07.047602538+01:00","level":"ERROR","msg":"Db error","event":"refresh_token_save_db","user_id":0}
+{"time":"2025-09-27T02:09:17.316481491+01:00","level":"ERROR","msg":"ERROR: column \"token\" does not exist (SQLSTATE 42703)","event":"refresh_token_save_db","user_id":0}
+{"time":"2025-09-27T02:10:00.703619449+01:00","level":"ERROR","msg":"must pass a pointer, not a value, to StructScan destination","event":"refresh_token_save_db","user_id":0}
+{"time":"2025-09-27T02:10:51.37704179+01:00","level":"ERROR","msg":"ERROR: duplicate key value violates unique constraint \"users_email_key\" (SQLSTATE 23505)","event":"user creation","user_id":0}
+{"time":"2025-09-27T02:11:09.68321207+01:00","level":"ERROR","msg":"missing destination name id in *models.RefreshToken","event":"refresh_token_save_db","user_id":0}

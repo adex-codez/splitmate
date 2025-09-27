@@ -1,0 +1,10 @@
+- [] Sign in and Sign up
+     - [] Sign in and Sign up using email and password
+     - [] Sign in with google account
+- [] View Active groups
+    - [] show active groups icon, name, total spent
+    - [] show empty state if no group was created
+- [] show recent activities  
+    - [] like who added an expense, what amount and  
+- [] Reminders about pending bill or settlements 
+- [] floating action button to add expense, add group and settle bills 
